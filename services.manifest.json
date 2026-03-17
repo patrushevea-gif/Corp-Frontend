@@ -1,0 +1,30 @@
+{
+  "hr": [
+    {
+      "name": "Мои отпуска",
+      "tech": "Laravel / PHP",
+      "description": "Виджет кадровых заявок через защищенный iFrame.",
+      "mode": "iframe",
+      "url": "https://hr.example.internal/widget/vacation"
+    }
+  ],
+  "it": [
+    {
+      "name": "Мои IT-заявки",
+      "tech": "GLPI / PHP",
+      "description": "Подключение тикетов поддержки через Web Component-адаптер.",
+      "mode": "web-component",
+      "tagName": "it-requests-widget"
+    }
+  ],
+  "finance": [
+    {
+      "name": "Финансовые отчеты",
+      "tech": "React MFE",
+      "description": "Микрофронтенд через Module Federation.",
+      "mode": "module-federation",
+      "remote": "financeRemote@https://finance.example.internal/remoteEntry.js",
+      "exposedModule": "./Widget"
+    }
+  ]
+}
