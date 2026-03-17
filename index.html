@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Корпоративный портал Россильбер</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Space+Grotesk:wght@600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <div class="bg-grid" aria-hidden="true"></div>
+    <header class="shell-header">
+      <div class="brand">
+        <h1 class="brand__title">Корпоративный портал Россильбер</h1>
+      </div>
+
+      <div class="header-actions">
+        <label class="search">
+          <span>🔎</span>
+          <input type="search" id="global-search" placeholder="Глобальный поиск по направлениям и сервисам" />
+        </label>
+        <button class="btn btn--ghost" type="button">Обратная связь</button>
+      </div>
+    </header>
+
+    <main class="layout">
+      <aside class="sidebar">
+        <h2>Навигация</h2>
+        <nav id="nav-list"></nav>
+        <section class="status-card">
+          <h3>Шина интеграций</h3>
+          <p>Shell App готов к подключению микрофронтендов через:</p>
+          <ul>
+            <li>Module Federation</li>
+            <li>iFrame-виджеты</li>
+            <li>Web Components</li>
+          </ul>
+        </section>
+      </aside>
+
+      <section class="content">
+        <div class="section-title-wrap">
+          <h2>Направления</h2>
+          <p>Промышленный дашборд без привязки к серверному стеку</p>
+        </div>
+        <div id="direction-grid" class="direction-grid"></div>
+
+        <div class="section-title-wrap">
+          <h2>Площадка подключения сервисов</h2>
+          <p>Выберите направление, чтобы увидеть контейнеры под конкретные системы.</p>
+        </div>
+        <div id="integration-zone" class="integration-zone"></div>
+      </section>
+    </main>
+
+    <template id="integration-template">
+      <article class="integration-card">
+        <header>
+          <h3></h3>
+          <span class="tech-badge"></span>
+        </header>
+        <p class="integration-card__desc"></p>
+        <div class="widget-host" data-host></div>
+      </article>
+    </template>
+
+    <script type="module" src="./app.js"></script>
+  </body>
+</html>
